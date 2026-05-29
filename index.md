@@ -8,9 +8,12 @@ This site's purpose is to collect information about what's happening with the Be
 
 Revol Church was given the land a couple years ago by the previous church, and is now working on selling it. 
 
-Many people weren't aware of this, so I decided to make a website that'd have some basic information about it.
+<div class='raising-money'>
+	There's a community effort going on to raise money to buy this land, protect the stream and surrounding habitat, and make it a permanent public space.
+	<br /><br />
 
-Please let me know if there's anything to add, or anything that should be corrected!
+	If you're interested in learning more and potentially donating, please <a href="mailto:ctodd405@gmail.com">contact Chris</a>.
+</div>
 
 <p><em>Note: This website is not affiliated with the <a href="https://beaverdamvalleyna.org/">Beaverdam Valley Neighborhood Association</a></em></p>
 
